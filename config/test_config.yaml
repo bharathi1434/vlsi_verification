@@ -1,0 +1,22 @@
+defaults: &defaults
+  verbosity: UVM_MEDIUM
+  timeout_ns: 100
+
+tests:
+  - name: test1
+    seed: 1
+    <<: *defaults
+
+  - name: test2
+    seed: 2
+    <<: *defaults
+    verbosity: UVM_HIGH
+
+  - name: test3
+    seed: 3
+    <<: *defaults
+    timeout_ns: 20
+
+  - name: test4
+    seed: 4
+    <<: *defaults
